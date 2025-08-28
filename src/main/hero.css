@@ -1,0 +1,369 @@
+/*importing the font from the folder*/
+@font-face {
+  font-family: "FunGames";
+  src: url("../fun-games-font/Fungames-lgPnq.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #080027, #670030);
+  color: white;
+  height: 100vh;
+  overflow: hidden;
+}
+
+ .hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  min-width: 300px;
+  min-height: 400px;
+  text-align: center;
+  position: relative;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+
+.hero-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  margin-top: 3rem;
+}
+.hero-input {
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  margin-bottom: 20px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.543);
+  color: #333;
+  width: 220px;
+  transition: transform 0.2s ease;
+}
+
+.hero-input:focus {
+  transform: scale(1.05);
+  font-weight: bold;
+  color: #080027;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.hero-description {
+  font-size: 1.2rem;
+  margin-top: -80px;
+  color: #ffcc00;
+  font-family: fantasy;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.hero-buttons button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: #ffffff;
+  color: #670030;
+  font-weight: bold;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+.hero-buttons button:hover {
+  background: #f0f0f0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+}
+.hero-buttons button:active {
+  background: #ddd;
+}
+
+.hero-status {
+  font-style: italic;
+  color: #ffcc00;
+  animation: blink 1s infinite;
+}
+@keyframes blink {
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.hero-choice,
+.hero-result {
+  font-size: 1.2rem;
+  margin: 5px 0;
+}
+
+.hero-result {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.hero-score {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  text-align: right;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 8px 8px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero-winner p {
+  font-size: 1.3rem;
+  margin-top: 15px;
+  color: #00ffcc;
+  font-weight: bold;
+  text-shadow: 0 0 10px rgba(0, 255, 204, 0.7);
+}
+
+.hero-reset {
+   display: flex;
+  gap: 15px;
+}
+.hero-reset button {
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: #670030;
+  color: white;
+  font-weight: bold;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+.hero-reset button:hover {
+  background: #800040;
+  transform: scale(1.05);
+}
+
+.blur-bg {
+  filter: blur(6px);
+  pointer-events: none;
+}
+
+.start-btn {
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 15px;
+  background: #910691;
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+.start-btn:hover {
+  transform: scale(1.1);
+  background: #00e6b8;
+}
+
+.battle-title {
+  margin-top:-70px ;
+  margin-bottom: 80px;
+  font-size: 2rem;
+  color: #ffcc00;
+  text-shadow: 0 0 10px rgba(255, 204, 0, 0.6);
+}
+
+.player-choice, .computer-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 50px;
+
+}
+.player-name{
+    font-size: 1.5rem;
+    margin: 2rem 3rem;
+    margin-top: -2rem;
+    font-family: fantasy;
+}
+.vs-text{
+    font-size: 6rem;
+    color: #ffcc00;
+    text-shadow: 0 0 10px rgba(255, 204, 0, 0.6);
+    font-family: FunGames;
+    margin: 0 1rem;}
+.battle img {
+    max-width: 100px;
+    max-height: 100px;
+    object-fit: contain;
+}
+.hero-result-section{
+    margin-top: 2rem;
+}
+.battle-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+}
+.weapon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.Myweapon {
+  max-width: 10rem;
+  max-height: 10rem;
+  transition: transform 0.2s ease;
+  margin-bottom: 10px;
+}
+.Myweapon {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+  border-radius: 15px;
+  padding: 10px;
+}
+.weapon:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+/*adding cross line in he middle of battle page */
+
+.battle-area {
+  position: relative;
+}
+
+.battle-area::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -10%;
+  right: 0;
+  height: 2px;
+  background: rgb(0, 19, 25);
+    background: linear-gradient(
+        90deg,
+        rgb(60, 26, 64) 0%,
+        rgba(255, 255, 255, 0.8) 50%,
+        rgb(101, 26, 68) 100%
+    );
+  transform: translateY(-20%);
+  rotate: 125deg;
+  margin: 0 260px;
+  z-index: -1;
+}
+.weaponChoosed {
+    transform: scale(1.8);
+    margin: 3rem;
+}
+/*---------------------------------------------*/
+.winner-loser-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 2rem 0;
+}
+.winner-img, .loser-img{
+    max-width: 10rem;
+    max-height: 10rem;
+    object-fit: contain;
+}
+.label{
+    font-size: 1.2rem;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-family: fantasy;
+}
+.winner-label {
+  color: #086d59;
+}
+.loser-label {
+  color: #8f253a;
+}
+.hero-screen{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.5rem;
+  gap: 15px;
+}
+.hero-screen h2 {
+  font-size: 2rem;
+  color: #ffcc00;
+  text-shadow: 0 0 10px rgba(255, 204, 0, 0.6);
+}
+
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .weapon img {
+    width: 100px;
+  }
+}
+
+ @media (max-width: 768px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .weapon img {
+    width: 90px;
+  }
+
+  .hero-input {
+    width: 70%;
+    font-size: 1rem;
+  }
+}
+
+ @media (max-width: 480px) {
+  .hero-title {
+    font-size: 1.6rem;
+  }
+
+  .weapon img {
+    width: 70px;
+  }
+
+  .hero-input {
+    width: 90%;
+    font-size: 0.9rem;
+  }
+
+  .hero-buttons {
+    gap: 15px;
+  }
+
+  .battle-area {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .winner-loser-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .winner-box,
+  .loser-box {
+    width: 100%;
+    max-width: 250px;
+  }}
